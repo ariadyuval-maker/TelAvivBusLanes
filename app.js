@@ -1739,7 +1739,7 @@ function unlockSpeech() {
 
         const utterance = new SpeechSynthesisUtterance('התראות מופעלות');
         utterance.lang   = 'he-IL';
-        utterance.rate   = 1.5;
+        utterance.rate   = 1.0;
         utterance.volume = 1.0;
 
         const voices = synth.getVoices();
@@ -1827,7 +1827,7 @@ function _speakNow(text) {
 
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang   = 'he-IL';
-    utterance.rate   = 1.5;
+    utterance.rate   = 1.0;
     utterance.volume = 1.0;
 
     const voices = synth.getVoices();
@@ -2005,7 +2005,7 @@ function setupDriveControls() {
             return;
         }
         const sample = new SpeechSynthesisUtterance('זה הקול שישמיע את ההתראות על נתיבי התחבורה הציבורית');
-        sample.lang = 'he-IL'; sample.voice = voice; sample.rate = 1.5;
+        sample.lang = 'he-IL'; sample.voice = voice; sample.rate = 1.0;
         window.speechSynthesis.speak(sample);
     });
     if (btnDrive) btnDrive.addEventListener('click', toggleDrivingMode);

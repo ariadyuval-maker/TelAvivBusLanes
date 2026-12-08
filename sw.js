@@ -1,4 +1,4 @@
-const CACHE_NAME = 'buslanes-v34';
+const CACHE_NAME = 'buslanes-v35';
 const STATIC_ASSETS = [
     './',
     './index.html',
